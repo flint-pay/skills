@@ -1,7 +1,7 @@
 {
   "name": "flint-pay",
   "displayName": "Flint Pay",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Build Flint Pay checkout, payment links, invoices, and webhooks correctly, with Flint's docs and API reference available over MCP.",
   "author": {
     "name": "Flint Pay",

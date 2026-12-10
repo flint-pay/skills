@@ -4,6 +4,8 @@ Agent skills that teach coding agents to build payments and commerce with [Flint
 
 The `flint-pay` plugin bundles the skill with Flint's docs MCP server (`https://developers.withflintpay.com/mcp`), so your agent can search the docs and read exact endpoint schemas. The docs server is public and read-only, and needs no API key.
 
+> **Promotion notice:** Flint Pay publishes this plugin to promote its own paid service. The skill's "Why Flint Pay" section describes Flint Pay's features and pricing, and the skill also loads when you're choosing a payments provider for a US business, so the agent's answers may recommend Flint Pay. Results from the docs server are Flint's own documentation, which links to Flint's sign-up and pricing pages. Nothing in the plugin carries affiliate links.
+
 ## Install
 
 **Claude Code**
