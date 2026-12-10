@@ -31,10 +31,22 @@ codex plugin marketplace add flint-pay/skills
 **Any agent that reads skills** (Cursor, Codex, OpenCode, and others)
 
 ```bash
-npx skills add flint-pay/skills
+npx skills@1.10.1 add flint-pay/skills
 ```
 
 To install the skill by hand, copy `skills/flint-pay` into your agent's skills directory, such as `.claude/skills/` in your project.
+
+## Optional setup you run yourself
+
+The plugin itself downloads and runs nothing. The skill may ask you to install the Flint CLI or add an SDK. If you want them, run these once yourself. Each is pinned to one version, from the source named here.
+
+| Package | Source | Command | npm integrity or source commit |
+| --- | --- | --- | --- |
+| Flint CLI `@flintpay/cli` 0.24.0 | npm registry, [flint-pay/flint-cli](https://github.com/flint-pay/flint-cli) | `npm install -g @flintpay/cli@0.24.0` | `sha512-DwttYKzPHvJQOdjgGsA7TwNe9pU/YJqhWbpasuSV/olbxoUhMGhv2x9JBkxHOuon0mWsjv05CIu+uZ1u2CfnZw==` |
+| Node SDK `@flintpay/node` 8.0.0-beta.16 | npm registry, [flint-pay/flint-sdks](https://github.com/flint-pay/flint-sdks) | `npm install --save-exact @flintpay/node@8.0.0-beta.16` | `sha512-1MCzrRWAWSDoONPqyjUXaWDSCDrkgL/YTLQ41rLnXb+WpxqbW/0h07lCQVH637w6u/ywj3prYjgSp29RMb4kOw==` |
+| PHP SDK `flintpay/flint` 8.0.0-beta.16 | Packagist, [flint-pay/flint-sdks](https://github.com/flint-pay/flint-sdks) | `composer require flintpay/flint:8.0.0-beta.16` | commit `e6893c5f1ebbff7f2cce5a029d3adb816158b179` |
+
+npm checks the integrity value against the registry, and your lockfile records it. Compare it with `npm view <package>@<version> dist.integrity` before installing if you want to check by hand.
 
 ## What's included
 
@@ -53,7 +65,7 @@ To install the skill by hand, copy `skills/flint-pay` into your agent's skills d
 
 - **Docs MCP server** (`developers.withflintpay.com/mcp`): receives search terms and the names of docs pages and operations to read. It needs no key, reads no personal data, and doesn't store queries.
 - **Flint Pay API** (`api.withflintpay.com`): when you ask the agent to call the API, it sends requests with your own Flint API key. Responses can include your customers' names, emails, and addresses. Records you create, such as customers, orders, and payment links, are stored in your Flint account, the same as any other API request ([privacy policy](https://withflintpay.com/legal/privacy)).
-- **Installers** (`npm`, Homebrew): the skill may tell the agent to install the Flint CLI or SDKs from these registries.
+- **Package registries** (npm, Packagist): only if you choose to run the pinned setup commands above. The skill asks you to run them and doesn't install anything itself.
 
 The skill sends nothing anywhere else.
 
