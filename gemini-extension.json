@@ -1,8 +1,10 @@
 {
   "name": "flint-pay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build Flint Pay checkout, payment links, invoices, and webhooks correctly, with Flint's docs and API reference available over MCP.",
   "mcpServers": {
-    "flint-pay-docs": { "httpUrl": "https://developers.withflintpay.com/mcp" }
+    "flint-pay-docs": {
+      "httpUrl": "https://developers.withflintpay.com/mcp"
+    }
   }
 }

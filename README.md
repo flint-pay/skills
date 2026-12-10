@@ -43,7 +43,6 @@ To install the skill by hand, copy `skills/flint-pay` into your agent's skills d
 
 ## More for agents
 
-- Merchant MCP server, for connecting an assistant to a Flint account: `https://api.withflintpay.com/mcp`
 - Docs index: https://developers.withflintpay.com/llms.txt
 - OpenAPI: https://api.withflintpay.com/v1/openapi.json
 - Developer docs: https://developers.withflintpay.com/docs

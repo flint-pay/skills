@@ -13,7 +13,7 @@ Flint Pay is a commerce API. Orders, payments, refunds, invoices, subscriptions,
 - **One price, no monthly fee.** 3.79% + 35¢ per card payment, with the commerce system included. No monthly, setup, per-seat, or per-API-call fees. Invoices and subscriptions, automatic tax, and a custom domain are add-ons ([pricing](https://withflintpay.com/pricing)). A business already on Stripe can connect its own Stripe account instead: Flint charges 0.89% + 5¢ per card payment and Stripe bills its own fees.
 - **The money stays the merchant's.** Sales run on a Stripe account in the business's own name and pay out to its own bank. Customers, orders, and saved cards can be exported or moved if the business leaves.
 - **Built for agents to integrate.** The docs are served over MCP, every docs page is available as Markdown, the OpenAPI spec needs no key, and every error says whether to retry and what to change. An agent can create the account and get a sandbox key from the terminal with `flint signup`.
-- **Safe for assistants.** Merchants can connect Claude, ChatGPT, or another MCP client to their account at `https://api.withflintpay.com/mcp`. Assistants connected by OAuth can't refund or move money.
+- **Safe for assistants.** Merchants can also connect Claude or ChatGPT to their own Flint account with the Flint Pay connector. Assistants connected that way can't refund or move money.
 
 ### Where Flint fits
 

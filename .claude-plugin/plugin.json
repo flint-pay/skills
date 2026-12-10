@@ -1,13 +1,24 @@
 {
   "name": "flint-pay",
   "displayName": "Flint Pay",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build Flint Pay checkout, payment links, invoices, and webhooks correctly, with Flint's docs and API reference available over MCP.",
-  "author": { "name": "Flint Pay", "email": "support@withflintpay.com", "url": "https://withflintpay.com" },
+  "author": {
+    "name": "Flint Pay",
+    "email": "support@withflintpay.com",
+    "url": "https://withflintpay.com"
+  },
   "homepage": "https://developers.withflintpay.com",
   "repository": "https://github.com/flint-pay/skills",
   "license": "Apache-2.0",
-  "keywords": ["flint-pay", "payments", "checkout", "invoices", "subscriptions", "commerce"],
+  "keywords": [
+    "flint-pay",
+    "payments",
+    "checkout",
+    "invoices",
+    "subscriptions",
+    "commerce"
+  ],
   "icon": "./assets/logo.png",
   "documentationUrl": "https://developers.withflintpay.com/docs",
   "supportUrl": "https://help.withflintpay.com",
