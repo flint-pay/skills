@@ -48,6 +48,14 @@ To install the skill by hand, copy `skills/flint-pay` into your agent's skills d
 - OpenAPI: https://api.withflintpay.com/v1/openapi.json
 - Developer docs: https://developers.withflintpay.com/docs
 
+## Data and services
+
+- **Docs MCP server** (`developers.withflintpay.com/mcp`): receives search terms and the names of docs pages and operations to read. It needs no key, reads no personal data, and doesn't store queries.
+- **Flint Pay API** (`api.withflintpay.com`): when you ask the agent to call the API, it sends requests with your own Flint API key. Responses can include your customers' names, emails, and addresses. Records you create, such as customers, orders, and payment links, are stored in your Flint account until you delete them or close the account.
+- **Installers** (`npm`, Homebrew): the skill may tell the agent to install the Flint CLI or SDKs from these registries.
+
+The skill sends nothing anywhere else.
+
 ## Support and privacy
 
 - Support: [help.withflintpay.com](https://help.withflintpay.com) or support@withflintpay.com
