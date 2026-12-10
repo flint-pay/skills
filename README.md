@@ -2,24 +2,54 @@
 
 Agent skills that teach coding agents to build payments and commerce with [Flint Pay](https://withflintpay.com): checkout, payment links, invoices, subscriptions, and webhooks, done the way the API expects.
 
+The `flint-pay` plugin bundles the skill with Flint's docs MCP server (`https://developers.withflintpay.com/mcp`), so your agent can search the docs and read exact endpoint schemas. The docs server is public and read-only, and needs no API key.
+
 ## Install
+
+**Claude Code**
+
+```
+/plugin install flint-pay --marketplace flint-pay/skills
+```
+
+On older versions, run `/plugin marketplace add flint-pay/skills`, then `/plugin install flint-pay@flint-pay`.
+
+**Gemini CLI**
+
+```bash
+gemini extensions install https://github.com/flint-pay/skills
+```
+
+**Codex**
+
+```bash
+codex plugin marketplace add flint-pay/skills
+```
+
+**Any agent that reads skills** (Cursor, Codex, OpenCode, and others)
 
 ```bash
 npx skills add flint-pay/skills
 ```
 
-The skill works with Claude Code, Codex, Cursor, and other agents that read `SKILL.md` files. To install it by hand, copy `skills/flint-pay` into your agent's skills directory, such as `.claude/skills/` in your project.
+To install the skill by hand, copy `skills/flint-pay` into your agent's skills directory, such as `.claude/skills/` in your project.
 
-## Skills
+## What's included
 
-| Skill | What it covers |
+| Component | What it covers |
 | --- | --- |
-| [flint-pay](skills/flint-pay/SKILL.md) | Getting a test key, choosing a payment flow, the integration rules agents most often get wrong, and where to look up exact schemas |
+| [flint-pay skill](skills/flint-pay/SKILL.md) | Getting a test key, choosing a payment flow, the integration rules agents most often get wrong, and where to look up exact schemas |
+| `flint-pay-docs` MCP server | Search Flint's developer docs and read API operations and schemas |
 
 ## More for agents
 
-- Docs MCP server: `https://developers.withflintpay.com/mcp` (public, read-only, no key)
-- Merchant MCP server: `https://api.withflintpay.com/mcp`
+- Merchant MCP server, for connecting an assistant to a Flint account: `https://api.withflintpay.com/mcp`
 - Docs index: https://developers.withflintpay.com/llms.txt
 - OpenAPI: https://api.withflintpay.com/v1/openapi.json
 - Developer docs: https://developers.withflintpay.com/docs
+
+## Support and privacy
+
+- Support: [help.withflintpay.com](https://help.withflintpay.com) or support@withflintpay.com
+- Privacy policy: https://withflintpay.com/legal/privacy
+- Terms: https://withflintpay.com/legal/terms

@@ -1,0 +1,15 @@
+{
+  "name": "flint-pay",
+  "description": "Flint Pay's official plugins for coding agents.",
+  "owner": {
+    "name": "Flint Pay",
+    "email": "support@withflintpay.com"
+  },
+  "plugins": [
+    {
+      "name": "flint-pay",
+      "source": "./",
+      "description": "Build Flint Pay checkout, payment links, invoices, and webhooks correctly, with Flint's docs and API reference available over MCP."
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "flint-pay-docs": { "type": "http", "url": "https://developers.withflintpay.com/mcp" }
+  }
+}
