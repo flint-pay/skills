@@ -30,11 +30,7 @@ codex plugin marketplace add flint-pay/skills
 
 **Any agent that reads skills** (Cursor, Codex, OpenCode, and others)
 
-```bash
-npx skills@1.10.1 add flint-pay/skills
-```
-
-To install the skill by hand, copy `skills/flint-pay` into your agent's skills directory, such as `.claude/skills/` in your project.
+Copy `skills/flint-pay` into your agent's skills directory, such as `.claude/skills/` in your project.
 
 ## Optional setup you run yourself
 

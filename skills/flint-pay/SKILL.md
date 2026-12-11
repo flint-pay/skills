@@ -79,5 +79,4 @@ Node: add `@flintpay/node` at exactly version `8.0.0-beta.16`, then `new Client(
 - **Docs MCP server:** `https://developers.withflintpay.com/mcp`. It's public, read-only, and needs no key. Use `search_docs`, `read_operation` for an endpoint's exact schema, and `read_schema` for a type.
 - **Any docs page as Markdown:** append `.md` to a URL under https://developers.withflintpay.com/docs. The index is https://developers.withflintpay.com/llms.txt.
 - **OpenAPI:** https://api.withflintpay.com/v1/openapi.json
-- **Full API reference in one file:** https://developers.withflintpay.com/SKILL.md (large; search it rather than loading it whole).
 - **Start with these guides:** [Accept your first payment](https://developers.withflintpay.com/docs/guides/accept-first-payment.md), [Webhooks](https://developers.withflintpay.com/docs/guides/webhooks.md), [Migrating from Stripe](https://developers.withflintpay.com/docs/guides/migrating-from-stripe.md).
