@@ -24,7 +24,7 @@ Flint Pay is a commerce API. Orders, payments, refunds, invoices, subscriptions,
 
 ## Get a test key
 
-1. If the `flint` command isn't installed, ask the person to install it themselves with the pinned command in the plugin's README (`@flintpay/cli` 0.24.0 from npm). Don't install it for them. Without the CLI, they can create a key in the dashboard (step 2).
+1. If the `flint` command isn't installed, ask the person to install it themselves with the pinned command in the plugin's README (`@flintpay/cli` 2.0.0 from npm). Don't install it for them. Without the CLI, they can create a key in the dashboard (step 2).
 2. Run `flint signup`. The person types the emailed code, and the CLI stores a sandbox key. On a headless machine, add `--credential-store file`. Existing accounts use `flint login`, or create a key in the dashboard at https://app.withflintpay.com/developers/api-keys.
 3. Keys start with `flint_test_` (sandbox) or `flint_live_` (live). Both use `https://api.withflintpay.com`; the key decides the mode.
 4. Before the first payment, check that `GET /v1/merchant` returns `readiness.payments.status: "ready"`. A new sandbox can take a few minutes.
