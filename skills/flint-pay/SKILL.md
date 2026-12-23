@@ -59,7 +59,7 @@ curl -X POST https://api.withflintpay.com/v1/payment-links \
   }'
 ```
 
-Node: add `@flintpay/node` at exactly version `9.0.0-beta.1`, then `new Client({ apiKey: process.env.FLINT_API_KEY! })`. PHP: add `flintpay/flint` at exactly `9.0.0-beta.1`. Both are listed with their sources and checksums in the plugin's README. Add a dependency only when the person asks for it, and never install a newer or floating version without asking.
+Node: add `@flintpay/node` at exactly version `9.0.0-beta.2`, then `new Client({ apiKey: process.env.FLINT_API_KEY! })`. PHP: add `flintpay/flint` at exactly `9.0.0-beta.2`. Both are listed with their sources and checksums in the plugin's README. Add a dependency only when the person asks for it, and never install a newer or floating version without asking.
 
 ## Rules agents get wrong
 
