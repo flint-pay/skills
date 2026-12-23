@@ -39,8 +39,8 @@ The plugin itself downloads and runs nothing. The skill may ask you to install t
 | Package | Source | Command | npm integrity or source commit |
 | --- | --- | --- | --- |
 | Flint CLI `@flintpay/cli` 0.24.0 | npm registry, [flint-pay/flint-cli](https://github.com/flint-pay/flint-cli) | `npm install -g @flintpay/cli@0.24.0` | `sha512-DwttYKzPHvJQOdjgGsA7TwNe9pU/YJqhWbpasuSV/olbxoUhMGhv2x9JBkxHOuon0mWsjv05CIu+uZ1u2CfnZw==` |
-| Node SDK `@flintpay/node` 8.0.0-beta.16 | npm registry, [flint-pay/flint-sdks](https://github.com/flint-pay/flint-sdks) | `npm install --save-exact @flintpay/node@8.0.0-beta.16` | `sha512-1MCzrRWAWSDoONPqyjUXaWDSCDrkgL/YTLQ41rLnXb+WpxqbW/0h07lCQVH637w6u/ywj3prYjgSp29RMb4kOw==` |
-| PHP SDK `flintpay/flint` 8.0.0-beta.16 | Packagist, [flint-pay/flint-sdks](https://github.com/flint-pay/flint-sdks) | `composer require flintpay/flint:8.0.0-beta.16` | commit `e6893c5f1ebbff7f2cce5a029d3adb816158b179` |
+| Node SDK `@flintpay/node` 9.0.0-beta.1 | npm registry, [flint-pay/flint-sdks](https://github.com/flint-pay/flint-sdks) | `npm install --save-exact @flintpay/node@9.0.0-beta.1` | `sha512-vl9O2jO4cLrSceKeraD2NjOMm3zy5eqfz16Q10xI4Bg6ZZ37dPiob+gUN1U+bw7V4yoBZnRoEKq1wfQ8AFZzaQ==` |
+| PHP SDK `flintpay/flint` 9.0.0-beta.1 | Packagist, [flint-pay/flint-sdks](https://github.com/flint-pay/flint-sdks) | `composer require flintpay/flint:9.0.0-beta.1` | commit `798689a21823f842595c34a040bbc7f328c4bfb6` |
 
 npm checks the integrity value against the registry, and your lockfile records it. Compare it with `npm view <package>@<version> dist.integrity` before installing if you want to check by hand.
 
